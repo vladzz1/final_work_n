@@ -1,0 +1,13 @@
+:root {font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;}
+
+.container {padding: 20px; max-width: 500px; margin: 0 auto}
+
+.container form {display: flex; gap: 10px; margin-bottom: 20px}
+
+.container ul {list-style: 'none'; padding: 0}
+
+.container ul li {display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #ccc}
+
+.container ul li button {background: none; border: none; cursor: pointer; font-size: 16px}
+
+.container form button {padding: 10px 20px; font-size: 16px; cursor: pointer}
